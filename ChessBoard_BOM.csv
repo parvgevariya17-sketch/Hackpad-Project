@@ -1,0 +1,23 @@
+Id;Designator;Footprint;Quantity;Designation;Supplier and ref;Unit price est. (USD);Total est. (USD)
+1;A1, A2;Pololu_Breakout-16_15.2x20.3mm;2;Pololu_Breakout_A4988;;1.20;2.40
+2;C1, C2;CP_Radial_D8.0mm_P3.50mm;2;100uF 50V;;0.15;0.30
+3;C3;C_Disc_D5.0mm_W2.5mm_P5.00mm;1;0.1uF;;0.05;0.05
+4;C4;CP_Radial_D8.0mm_P3.50mm;1;220uF 16V;;0.15;0.15
+5;D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44, D45, D46, D47, D48, D49, D50, D51, D52, D53, D54, D55, D56, D57, D58, D59, D60, D61, D62, D63, D64;D_DO-35_SOD27_P7.62mm_Horizontal;64;1N4148;;0.02;1.28
+6;D66;D_DO-201AD_P15.24mm_Horizontal;1;1N5822;;0.15;0.15
+7;F1;Fuseholder_Cylinder-5x20mm_Schurter_0031_8201_Horizontal_Open;1;5A;;0.80;0.80
+8;J1, J2;JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical;2;Conn_01x04;;0.20;0.40
+9;J3;JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical;1;Conn_01x02;;0.15;0.15
+10;J4;BarrelJack_Horizontal;1;Barrel_Jack;;0.40;0.40
+11;J5, J6, J7;PinSocket_1x19_P2.54mm_Vertical;3;Conn_01x19;;0.30;0.90
+12;J8, J9;TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal;2;Conn_01x02;;0.35;0.70
+13;J10;PinHeader_1x03_P2.54mm_Vertical;1;Conn_01x03;;0.05;0.05
+14;J11, J12;PinHeader_1x02_P2.54mm_Vertical;2;Conn_01x02;;0.05;0.10
+15;J13;PinHeader_2x05_P2.54mm_Vertical;1;Conn_02x05_Odd_Even;;0.15;0.15
+16;Q1;TO-220-3_Vertical;1;IRLZ44N;;0.80;0.80
+17;R1;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;1;100;;0.02;0.02
+18;R2;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;1;10K;;0.02;0.02
+19;R3, R4;R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;2;4.7K;;0.02;0.04
+20;SW2, SW3, SW4, SW5, SW6, SW7, SW8, SW9, SW10, SW11, SW12, SW13, SW14, SW15, SW16, SW17, SW18, SW19, SW20, SW21, SW22, SW23, SW24, SW25, SW26, SW27, SW28, SW29, SW30, SW31, SW32, SW33, SW34, SW35, SW36, SW37, SW38, SW39, SW40, SW41, SW42, SW43, SW44, SW45, SW46, SW47, SW48, SW49, SW50, SW51, SW52, SW53, SW54, SW55, SW56, SW57, SW58, SW59, SW60, SW61, SW62, SW63, SW64, SW65;R_Axial_DIN0411_L9.9mm_D3.6mm_P20.32mm_Horizontal;64;SW_Reed;;0.17;10.88
+21;U1;DIP-28_W7.62mm;1;MCP23017x-x-SP;;1.80;1.80
+;;;;TOTAL;;;21.54
